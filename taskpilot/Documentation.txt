@@ -1,0 +1,17 @@
+Important notes:
+1. We should know how to convert HTML, CSS to React.
+2. We need to know how we can add interactive in our existing project.
+3. We learn how to handle svg in React.
+
+Feature List:
+1. Have a header
+2. Have a footer
+3. have a hero section
+4. List the tasks
+5. Delete a tasks
+6. Delete all tasks
+7. Add a tasks
+8. Edit a tasks
+9. Mark a task fav/UnFav
+10. Search tasks
+11. Show no tasks found
